@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculator — Very Tampubolon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex items-center justify-between">
+      <a href="index.html" class="brand"><span class="brand-initial">VERY</span><span class="brand-name">T.</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Portfolio</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="register.html" class="nav-cta">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="nav-spacer"></div>
+
+  <main class="container py-12">
+    <h2 class="section-title text-center">Calculator</h2>
+
+    <div class="mt-8 w-full max-w-sm mx-auto card">
+      <input id="display" class="input text-xl mb-4" placeholder="0" readonly>
+      <div class="grid grid-cols-4 gap-3">
+
+        <button class="calc-btn" data-value="7">7</button>
+        <button class="calc-btn" data-value="8">8</button>
+        <button class="calc-btn" data-value="9">9</button>
+        <button class="calc-btn op" data-value="/">÷</button>
+
+        <button class="calc-btn" data-value="4">4</button>
+        <button class="calc-btn" data-value="5">5</button>
+        <button class="calc-btn" data-value="6">6</button>
+        <button class="calc-btn op" data-value="*">×</button>
+
+        <button class="calc-btn" data-value="1">1</button>
+        <button class="calc-btn" data-value="2">2</button>
+        <button class="calc-btn" data-value="3">3</button>
+        <button class="calc-btn op" data-value="-">−</button>
+
+        <button class="calc-btn" data-value="0">0</button>
+        <button class="calc-btn" data-value=".">.</button>
+        <button class="calc-btn clear" data-value="C">C</button>
+        <button class="calc-btn op" data-value="+">+</button>
+        <button class="calc-btn equals col-span-4" data-value="=">=</button>
+      </div>
+    </div>
+
+    <footer class="mt-12 text-center small-muted">&copy; Very Tampubolon • 2482004</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

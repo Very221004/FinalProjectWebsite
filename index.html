@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Very Tampubolon — IT Student</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container flex items-center justify-between">
+      <a href="index.html" class="brand">
+        <span class="brand-initial">VERY</span>
+        <span class="brand-name">T.</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Portfolio</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="register.html" class="nav-cta">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="nav-spacer"></div>
+
+  <main class="container py-12">
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="hero-title">Hi, I'm <span class="accent">Very Tampubolon</span> 👋</h1>
+        <p class="tagline">IT Student | Future Developer</p>
+        <p class="mt-6">Saya seorang mahasiswa yang tertarik pada pengembangan software, khususnya di bidang web development dan teknologi modern. Saya suka belajar, bereksperimen, dan membangun proyek kecil untuk meningkatkan kemampuan.</p>
+        <div class="mt-8 flex gap-4">
+          <a href="gallery.html" class="btn">View Portfolio</a>
+          <a href="about.html" class="btn ghost">About Me</a>
+        </div>
+      </div>
+
+      <div class="card profile-card">
+        <!-- Replace src with your real photo later -->
+        <img src="https://i.ibb.co.com/vxkK8zMV/bio.png" alt="Very Tampubolon" class="profile-photo">
+        <p class="mt-4 small-muted text-center">- Profile picture -</p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="section-title">Skills</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+        <div class="skill card">
+          <div class="skill-title">HTML &amp; CSS</div>
+          <div class="skill-bar"><div style="width:85%"></div></div>
+        </div>
+        <div class="skill card">
+          <div class="skill-title">JavaScript</div>
+          <div class="skill-bar"><div style="width:75%"></div></div>
+        </div>
+        <div class="skill card">
+          <div class="skill-title">C++</div>
+          <div class="skill-bar"><div style="width:60%"></div></div>
+        </div>
+        <div class="skill card">
+          <div class="skill-title">Git &amp; Tools</div>
+          <div class="skill-bar"><div style="width:70%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-12 text-center small-muted">
+      &copy; Very Tampubolon • NIM 2482004
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
